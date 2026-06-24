@@ -1,0 +1,26 @@
+{
+  "displayName": "Address",
+  "abstract": false,
+  "data": {
+    "address_street": {
+      "displayName": "Street",
+      "type": "string"
+    },
+    "address_city": {
+      "displayName": "City",
+      "type": "string"
+    },
+    "address_state": {
+      "displayName": "State",
+      "type": "string",
+      "constraint": {
+        "table": "States",
+        "column": "states"
+      }
+    },
+    "address_zipcode": {
+      "displayName": "Zip Code",
+      "type": "string"
+    }
+  }
+}

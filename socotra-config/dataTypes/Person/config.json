@@ -1,0 +1,26 @@
+{
+  "abstract": true,
+  "displayName": "Person",
+  "data": {
+    "firstName": {
+      "displayName": "First Name",
+      "type": "string"
+    },
+    "lastName": {
+      "displayName": "Last Name",
+      "type": "string"
+    },
+    "dateOfBirth": {
+      "displayName": "Date of Birth",
+      "type": "date"
+    },
+    "email": {
+      "displayName": "Email",
+      "type": "string?"
+    },
+    "phoneNumber": {
+      "displayName": "Phone Number",
+      "type": "string"
+    }
+  }
+}

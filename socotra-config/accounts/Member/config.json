@@ -1,0 +1,22 @@
+{
+  "displayName": "Member",
+  "abstract": false,
+  "data": {
+    "firstName": {
+      "displayName": "First Name",
+      "type": "string"
+    },
+    "lastName": {
+      "displayName": "Last Name",
+      "type": "string"
+    },
+    "email": {
+      "displayName": "Email",
+      "type": "string"
+    },
+    "phone": {
+      "displayName": "Phone Number",
+      "type": "string"
+    }
+  }
+}

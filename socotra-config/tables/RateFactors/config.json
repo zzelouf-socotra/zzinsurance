@@ -1,0 +1,61 @@
+{
+  "columns": {
+    "factorType": {
+      "dataType": "string",
+      "isKey": true
+    },
+    "factorKey": {
+      "dataType": "string",
+      "isKey": true
+    },
+    "factorValue": {
+      "dataType": "string",
+      "isKey": false
+    },
+    "baseFee": {
+      "dataType": "string",
+      "isKey": false
+    },
+    "bodilyInjuryLimit": {
+      "dataType": "string",
+      "isKey": false
+    },
+    "bodilyInjuryDeductible": {
+      "dataType": "string",
+      "isKey": false
+    },
+    "underinsuredMotoristLimit": {
+      "dataType": "string",
+      "isKey": false
+    },
+    "uninsuredMotoristLimit": {
+      "dataType": "string",
+      "isKey": false
+    },
+    "propertyDamageLimit": {
+      "dataType": "string",
+      "isKey": false
+    },
+    "propertyDamageDeductible": {
+      "dataType": "string",
+      "isKey": false
+    },
+    "medicalPaymentsLimit": {
+      "dataType": "string",
+      "isKey": false
+    },
+    "roadsideServiceLimit": {
+      "dataType": "string",
+      "isKey": false
+    },
+    "collisionDeductible": {
+      "dataType": "string",
+      "isKey": false
+    },
+    "comprehensiveDeductible": {
+      "dataType": "string",
+      "isKey": false
+    }
+  },
+  "selectionTimeBasis": "currentTime"
+}

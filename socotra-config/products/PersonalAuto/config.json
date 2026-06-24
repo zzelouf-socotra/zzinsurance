@@ -1,0 +1,35 @@
+{
+  "abstract": false,
+  "displayName": "Personal Auto",
+  "eligibleAccountTypes": [
+    "Member"
+  ],
+  "contents": [
+    "Vehicle+"
+  ],
+  "data": {
+    "address" : {
+      "displayName" : "Home Address",
+      "type" : "Address"
+    },
+    "drivers" : {
+      "displayName" : "Drivers",
+      "type" : "Driver*"
+    },
+    "priorFraudConvictions": {
+      "displayName": "Prior Fraud Convictions",
+      "type": "string?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3+"
+      ]
+    }
+  },
+  "charges": [
+    "Premium"
+  ],
+  "defaultTermDuration": 6,
+  "defaultDurationBasis": "months"
+}

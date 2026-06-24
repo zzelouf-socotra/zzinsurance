@@ -1,0 +1,40 @@
+{
+  "abstract": false,
+  "displayName": "Vehicle",
+  "contents": [
+    "BodilyInjury!",
+    "PropertyDamage!",
+    "Collision?",
+    "Comprehensive?"
+  ],
+  "charges": [
+    "Premium",
+    "BodilyInjury",
+    "Collision",
+    "Comprehensive",
+    "PropertyDamage"
+  ],
+  "data": {
+    "vehicleType": {
+      "displayName": "Vehicle Type",
+      "type": "string",
+      "options": [
+        "Sedan",
+        "SUV",
+        "Truck"
+      ]
+    },
+    "state": {
+      "displayName": "License State",
+      "type": "string?",
+      "constraint": {
+        "table": "States",
+        "column": "states"
+      }
+    },
+    "licensePlate": {
+      "displayName": "License Plate Number",
+      "type": "string?"
+    }
+  }
+}

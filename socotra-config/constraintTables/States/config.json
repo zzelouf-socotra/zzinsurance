@@ -1,0 +1,9 @@
+{
+  "columns" : {
+    "states" : {
+      "dataType" : "string",
+      "makeDistinct" : true
+    }
+  },
+  "selectionTimeBasis" : "currentTime"
+}

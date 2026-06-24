@@ -1,0 +1,30 @@
+{
+  "type": "deductible",
+  "displayName": "Deductible",
+  "options": {
+    "*DED_500": {
+      "displayName": "$500",
+      "value": 500,
+      "displayHints": {
+        "displayName": "$500",
+        "displayOrder": 1
+      }
+    },
+    "DED_1000": {
+      "displayName": "$1,000",
+      "value": 1000,
+      "displayHints": {
+        "displayName": "$1,000",
+        "displayOrder": 2
+      }
+    },
+    "DED_1500": {
+      "displayName": "$1,500",
+      "value": 1500,
+      "displayHints": {
+        "displayName": "$1,500",
+        "displayOrder": 3
+      }
+    }
+  }
+}

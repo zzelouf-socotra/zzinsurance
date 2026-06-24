@@ -1,0 +1,6 @@
+{
+  "abstract" : false,
+  "displayName" : "Bodily Injury",
+  "coverageTerms" : [ "Deductible!", "Limit!" ],
+  "charges" : [ "Premium" ]
+}

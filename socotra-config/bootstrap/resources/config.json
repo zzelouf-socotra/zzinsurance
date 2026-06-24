@@ -1,0 +1,16 @@
+{
+  "resourceInstances" : {
+    "RateFactors_01" : {
+      "staticName" : "RateFactors"
+    },
+    "States_01" : {
+      "staticName" : "States"
+    }
+  },
+  "resourceGroups" : {
+    "initialGroup" : {
+      "selectionStartTime" : "1970-01-01T00:00:00Z",
+      "resourceNames" : [ "States_01", "RateFactors_01"]
+    }
+  }
+}

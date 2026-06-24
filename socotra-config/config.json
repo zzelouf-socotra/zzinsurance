@@ -1,0 +1,12 @@
+{
+  "defaultTimeZone": "US/Eastern",
+  "defaultCurrency": "USD",
+  "defaultDurationBasis": "months",
+  "defaultInstallmentPlan": "",
+  "defaultBillingPlan": "",
+  "defaultDelinquencyPlan": "",
+  "defaultAuxDataSettings": "BasicAux",
+  "defaultAutoRenewalPlan": "",
+  "defaultShortfallTolerancePlan": "BasicTolerance",
+  "defaultTermDuration": 6
+}

@@ -1,0 +1,19 @@
+{
+  "abstract": false,
+  "extend": "Person",
+  "displayName": "Driver",
+  "data": {
+    "licenseNum": {
+      "type": "string?",
+      "displayName": "License Number"
+    },
+    "state": {
+      "displayName": "License State",
+      "type": "string?",
+      "constraint": {
+        "table": "States",
+        "column": "states"
+      }
+    }
+  }
+}
