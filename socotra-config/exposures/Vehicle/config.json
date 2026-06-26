@@ -35,6 +35,22 @@
     "licensePlate": {
       "displayName": "License Plate Number",
       "type": "string?"
+    },
+    "vin": {
+      "displayName": "VIN",
+      "type": "string?"
+    },
+    "make": {
+      "displayName": "Make",
+      "type": "string?"
+    },
+    "model": {
+      "displayName": "Model",
+      "type": "string?"
+    },
+    "year": {
+      "displayName": "Year",
+      "type": "string?"
     }
   }
 }
